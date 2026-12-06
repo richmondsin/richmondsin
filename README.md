@@ -1,4 +1,4 @@
-![Richmond Sin](banner-alps-name.png)
+![Richmond Sin](banner-alps-serif.png)
 
 ### Hi, welcome to my GitHub! 👋
 
