@@ -1,4 +1,4 @@
-![Richmond Sin, building things with AI, data, and code](banner.png)
+![Richmond Sin, building things with AI, data, and code](banner-mountains.png)
 
 ### Hi, welcome to my GitHub! 👋
 
