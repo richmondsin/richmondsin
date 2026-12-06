@@ -1,4 +1,4 @@
-![Richmond Sin, building things with AI, data, and code](banner-mountains.png)
+![Richmond Sin, researcher, traveller and photographer](banner-twilight.png)
 
 ### Hi, welcome to my GitHub! 👋
 
