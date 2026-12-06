@@ -1,4 +1,4 @@
-![Richmond Sin, researcher, traveller and photographer](banner-alps.png)
+![Richmond Sin](banner-alps-name.png)
 
 ### Hi, welcome to my GitHub! 👋
 
